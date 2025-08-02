@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "832785685960",
+    "project_id": "insaneplanu",
+    "storage_bucket": "insaneplanu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:832785685960:android:42761cb906259a469af4fd",
+        "android_client_info": {
+          "package_name": "com.university.schedule.campus_events"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "832785685960-fehcs3p23th8phif6e3itallgpfp5ilp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.university.schedule.campus_events",
+            "certificate_hash": "83c624f76bf401a2bd87840cf8711a8c14a9327a"
+          }
+        },
+        {
+          "client_id": "832785685960-grgf1ch5grfj9olq5k6c3b007uk1gpl3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAX6PGpDu3risZLyisRQMH2y3Fwi5qM4JI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "832785685960-grgf1ch5grfj9olq5k6c3b007uk1gpl3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
